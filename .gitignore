@@ -1,0 +1,9 @@
+# Protect database credentials
+config.properties
+.env
+
+# Java compiled files
+*.class
+
+# VS Code temporary files
+.settings/
